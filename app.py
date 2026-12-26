@@ -3,7 +3,7 @@ import pandas as pd
 import streamlit as st
 
 st.set_page_config(page_title="Zippto Night Owl", layout="wide")
-load = st.cache_data(lambda: pd.read_parquet("data/dashboard.parquet"))
+load = st.cache_data(lambda: pd.read_parquet("dashboard.parquet"))
 d = load()
 st.title("Zippto Night Owl: does night delivery pay?")
 
